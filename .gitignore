@@ -1,0 +1,9 @@
+# Hide real Wi-Fi credentials
+secrets.h
+**/secrets.h
+
+# Ignore build and OS files
+build/
+*.bin
+*.elf
+.DS_Store
